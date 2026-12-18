@@ -1,0 +1,20 @@
+# Payload + game data: fetched by AsuraWrath.sh --install-only (upstream
+# release, sha256-verified) or pushed from the source workspace; never in git.
+asura/asura_wrath
+asura/librexruntime.so
+asura/librexgpu-mantra.so
+asura/libdxcompiler.so
+asura/mantra_shadergen
+asura/assets/
+asura/mantra_shaders.mshc
+asura/payload.tar.gz
+asura/extracted/
+asura/*.iso
+
+# Runtime state
+asura/conf/
+asura/data/
+asura/log.txt
+asura/launcher.cfg
+asura/controller_mappings.txt
+asura/.installed

@@ -1,0 +1,27 @@
+{
+    "version": 2,
+    "name": "AsuraWrath.zip",
+    "items": [
+        "AsuraWrath.sh",
+        "asura"
+    ],
+    "items_opt": null,
+    "attr": {
+        "title": "Asura's Wrath",
+        "desc": "Asura's Wrath (Capcom/CyberConnect2, 2012), statically recompiled from Xbox 360 PowerPC to C++23 with asuras-wrath-recomp (ReXGlue) and rendered natively on Vulkan by the in-repo mantra renderer. Twelve chapters of QTE-fueled wrath, widescreen and upscalers supported.",
+        "inst": "Ready to run once asura/ holds the game: first launch downloads the linux-aarch64 payload and the mantra shader cache from the upstream release (sha256-verified), then you supply the game (an Asura's Wrath ISO with extract-xiso available, or a pre-extracted default.xex + BCGame/ in asura/extracted/).",
+        "genres": [
+            "action"
+        ],
+        "porter": [
+            "didge316"
+        ],
+        "image": {},
+        "rtr": false,
+        "runtime": null,
+        "reqs": [],
+        "arch": [
+            "aarch64"
+        ]
+    }
+}

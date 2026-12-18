@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+	<game>
+		<path>./AsuraWrath.sh</path>
+		<name>Asura's Wrath</name>
+		<desc>Asura's Wrath, Capcom/CyberConnect2's 2012 cel-shaded brawler, statically recompiled from Xbox 360 PowerPC to C++23 with asuras-wrath-recomp and rendered natively on Vulkan by the in-repo mantra renderer. Avenging god, twelve chapters of QTE-fueled wrath. Widescreen and upscalers supported. User-supplied game ISO required.</desc>
+		<releasedate>20120209T000000</releasedate>
+		<developer>CyberConnect2</developer>
+		<publisher>Capcom</publisher>
+		<genre>Action / Brawler</genre>
+		<image>./asura/cover.png</image>
+	</game>
+</gameList>
